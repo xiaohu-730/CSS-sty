@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    .grandfather {
+      position: relative;
+      width: 1000px;
+      height: 1000px;
+      background-color: purple;
+      padding: 50px;
+    }
+    .father {
+      position: relative;
+      width: 500px;
+      height: 500px;
+      background-color: skyblue;
+    }
+    .son {
+      position: absolute;
+      /* top: 10px;
+      left: 10px; */
+      /* top: 100px;
+      right: 200px; */
+      bottom: 10px;
+      left: 30px;
+      width: 200px;
+      height: 200px;
+      background-color: pink;
+    }
+  </style>
+</head>
+<body>
+  <div class="grandfather">
+    <div class="father">
+      <div class="son"></div>
+    </div>
+  </div>
+  
+</body>
+</html>
