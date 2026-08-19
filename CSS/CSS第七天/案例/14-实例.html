@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    *{
+      margin: 0;
+      padding: 0;
+    }
+    .box {
+      width: 339px;
+      height: 69px;
+      background-color: skyblue;
+      margin: 100px auto;
+      border: 1px solid white;
+    }
+    .box .price {
+      position: absolute;
+      width: 300px;
+      height: 45px;
+      background-color: white;
+      margin: 12px 20px;
+    }
+    .red {
+      position: relative;
+      width: 175px;
+      height: 45px;
+      background-color: red;
+    }
+    .red h3 {
+      text-align: center;
+      line-height: 45px;
+      font-size: 20px;
+      color: #fff;
+    }
+    .sanjiao {
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 0;
+      height: 0;
+      border-width: 45px 15px 0 0;
+      border-style: solid;
+      border-color: transparent white transparent transparent;
+    }
+    .price .yuanjia {
+      position: absolute;
+      top: 10px;
+      right: 25px;
+      font-size: 20px;
+      color: #ddd;
+      text-decoration: line-through;
+    }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <div class="price">
+      <div class="red">
+        <h3>￥1650.00</h3>
+        <div class="sanjiao"></div>
+      </div>
+      <h3 class="yuanjia">￥5088.00</h3>
+    </div>
+  </div>
+</body>
+</html>

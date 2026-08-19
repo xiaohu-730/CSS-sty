@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+    }
+    .logo {
+      position: relative;
+      width: 49px;
+      height: 49px;
+      margin-top: 25px;
+      margin-left: 100px;
+      background-color: #ff6700;
+    }
+    .logo::before,
+    .logo::after {
+      content: '';
+      position: absolute;
+      display: block;
+      width: 49px;
+      height: 49px;
+      background-color: #ff6700;
+    }
+    .logo::before {
+      left: 0px;
+      background: url(./mi-logo.png) no-repeat center;
+    }
+    .logo::after {
+      left: 49px;
+      background: url(./mi-home.png) no-repeat center;
+    }
+    logo:hover:before {
+      left: -49px;
+    }
+    logo:hover:after {
+      left: 0px;
+    }
+  </style>
+</head>
+<body>
+  <div class="logo"></div>
+</body>
+</html>
