@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <script>
+    function getTime(second = 0) {
+      let h = parseInt(second / 60 / 60 % 24) 
+      let m = parseInt(second / 60 % 60)
+      let s = parseInt(second % 60)
+      if (h < 10) {
+        h = '0' + h
+      }
+      if (m < 10) {
+        m = '0' + m
+      }
+      if (s < 10) {
+        s = '0' + s
+      }
+      return [h,m,s]
+    }
+    let x = +prompt('请输入秒数')
+    let arr = getTime(x) 
+    document.write(`转换为时分秒为${arr[0]}时${arr[1]}分${arr[2]}秒`)   
+  </script>
+</body>
+</html>
