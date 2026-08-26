@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <div class="box">我是文字内容</div>
+  <script>
+    const obj = {
+      uname: 'pink'
+    }
+    console.log(obj.uname);
+    obj.uname = 'red'
+    console.log(obj.uname);
+    
+    const box = document.querySelector('.box')
+    // console.log(box.innerText)
+    // box.innerText = '我是文字内容1'
+    // console.log(box.innerText)
+    // box.innerText = '<strong>我是文字内容1</strong>' //不解析标签
+    
+    console.log(box.innerHTML)
+    box.innerHTML = '我是一个蚊子'
+    console.log(box.innerHTML)
+    box.innerHTML = '<strong>我是一个蚊子</strong>' //解析标签
+    
+  </script>
+</body>
+</html>

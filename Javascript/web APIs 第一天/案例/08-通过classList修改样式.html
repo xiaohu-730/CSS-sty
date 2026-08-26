@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    .box {
+      height: 200px;
+      width: 200px;
+      color: #333;
+      background-color: skyblue;
+    }
+    .active {
+      color: red;
+      background-color: pink;
+    }
+  </style>
+</head>
+<body>
+  <div class="box active">文字</div>
+  <script>
+    const box = document.querySelector('.box')
+    // box.classList.add('active')
+    // box.classList.remove('box')
+    box.classList.toggle('active')
+    //切换类 toggle  有就删去 没有就加上
+  </script>
+</body>
+</html>

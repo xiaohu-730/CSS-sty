@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    .box {
+      width: 200px;
+      height: 200px;
+    }
+  </style>
+</head>
+<body>
+  <div class="box">123</div>
+  <div class="box">abc</div>
+  <p id="nav"></p>
+  <ul>
+    <li>12</li>
+    <li>34</li>
+    <li>56</li>
+  </ul>
+  <h1>xiaohu</h1>
+  <script>
+    const box = document.querySelectorAll('.box')
+    console.log(box)
+    const p = document.querySelector('#nav')
+    console.log(p);
+    const li = document.querySelector('ul li:first-child')
+    console.log(li);
+    const lis = document.querySelectorAll('ul li')
+    console.log(lis);
+    const h = document.querySelector('h1')
+    h.style.color = 'red'
+  </script>
+</body>
+</html>
