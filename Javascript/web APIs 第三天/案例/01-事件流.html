@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    .father {
+      width: 500px;
+      height: 500px;
+      background-color: pink;
+    }
+    .son {
+      width: 200px;
+      height: 200px;
+      background-color: skyblue;
+    }
+  </style>
+</head>
+<body>
+  <div class="father">
+    <div class="son"></div>
+  </div>
+  <script>
+
+    const fa = document.querySelector('.father')
+    const son = document.querySelector('.son')
+    //事件流分为事件捕获和事件冒泡
+    
+    //捕获
+    // document.addEventListener('click' , function() {
+    //   alert('yeye')
+    // }, true)
+    // fa.addEventListener('click', function () {
+    //   alert('baba')
+    // }, true)
+    // son.addEventListener('click', function () {
+    //   alert('son')
+    // }, true)
+    
+    //true代表捕获阶段  false代表冒泡阶段
+    
+    //冒泡
+     document.addEventListener('click', function () {
+        alert('yeye')
+      })
+      fa.addEventListener('click', function () {
+        alert('baba')
+      })
+      son.addEventListener('click', function (e) {
+        alert('son')
+        e.stopPropagation()
+      })
+  </script>
+</body>
+</html>
