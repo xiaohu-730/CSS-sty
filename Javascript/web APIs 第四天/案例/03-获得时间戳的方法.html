@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <script>
+    const date = new Date()
+    console.log(date.getTime())
+
+    console.log(+new Date());
+    
+    console.log(Date.now());
+    
+    console.log(+new Date());
+    console.log(+new Date('2026-08-30 15:42:01'));
+
+    const arr = ['星期日', '星期1', '星期2', '星期3', '星期4', '星期5', '星期6']
+    console.log(arr[new Date().getDay()])
+  </script>
+</body>
+</html>
