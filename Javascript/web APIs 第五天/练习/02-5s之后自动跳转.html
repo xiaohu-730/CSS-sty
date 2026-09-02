@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <a href="http://wwww.baidu.com">5s钟之后自动跳转</a>
+
+  <script>
+    const a = document.querySelector('a')
+    let i = 5
+    let n =  setInterval(function() {
+      i--
+      a.innerHTML = `${i}s钟之后自动跳转`
+      if(i === 0) {
+        clearInterval(n)
+        location.href = 'http://wwww.baidu.com'
+      }
+    } , 1000)
+  </script>
+</body>
+</html>
