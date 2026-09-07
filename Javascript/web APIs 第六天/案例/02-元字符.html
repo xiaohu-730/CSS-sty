@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <script>
+    // 元字符中的边界符
+    console.log(/哈/.test('哈'))
+    console.log(/哈/.test('哈哈'))
+    console.log(/哈/.test('二哈'))
+
+    console.log(/^哈/.test('哈'))
+    console.log(/^哈/.test('哈哈'))
+    console.log(/^哈/.test('二哈'))
+
+    console.log(/^哈$/.test('哈'))
+    console.log(/^哈$/.test('哈哈'))
+    console.log('-------------')
+    //量词
+    console.log(/^哈*$/.test(''))
+    console.log(/^哈*$/.test('哈哈哈哈哈'))
+
+    console.log(/^哈+$/.test(''))
+    console.log(/^哈+$/.test('哈哈哈哈哈'))
+
+    console.log(/^哈?$/.test(''))
+    console.log(/^哈?$/.test('哈'))
+    console.log(/^哈?$/.test('哈哈哈哈哈'))
+    console.log('-------------')
+
+    console.log(/^哈{5}$/.test('哈哈哈哈哈'))
+    console.log(/^哈{5}$/.test('哈哈哈哈'))
+    console.log(/^哈{5,}$/.test('哈哈哈哈哈'))
+    console.log(/^哈{5,}$/.test('哈哈哈哈哈哈哈哈哈哈哈'))
+    console.log(/^哈{5,11}$/.test('哈哈哈哈哈哈哈哈哈哈哈'))
+    console.log(/^哈{5,11}$/.test('哈哈哈哈'))
+    console.log(/^哈{5,11}$/.test('哈哈哈哈哈哈哈哈'))
+
+    //字符类
+    console.log('-------------')
+
+    console.log(/^[abc]$/.test('a'))
+    console.log(/^[abc]$/.test('b'))
+    console.log(/^[abc]$/.test('c'))
+    console.log(/^[abc]{2}$/.test('ab'))
+
+  </script>
+</body>
+</html>
