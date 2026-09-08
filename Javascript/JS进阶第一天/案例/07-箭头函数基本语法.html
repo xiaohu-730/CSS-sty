@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <script>
+    //普通函数声明
+    // function fn() {
+    //   console.log(213)
+    // }
+
+    //函数表达式
+    const fun = function() {
+      console.log(123)
+    }
+
+    //箭头函数
+    const fn = () => {
+      console.log(456)
+    }
+    fn()
+
+    const fx = x => console.log(x)
+    fx(100)
+
+    const fz = x => x + x
+    console.log(fz(1))
+    
+
+    const fo = (uname) => ({uname: uname})  
+    console.log(fo('刘德华'))
+    
+    </script>
+</body>
+</html>

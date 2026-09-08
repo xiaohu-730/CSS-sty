@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <script>
+    // const obj = {
+    //   uname: 'pink',
+    //   age: 18
+    // }
+
+    // const {uname, age} = {uname: 'pink', age: 18}
+    // console.log(uname)
+    // console.log(age)
+
+    // const uname = 'pink'
+
+    // //给对象结构的变量改名字
+    // const {uname: name , age} = {uname:'red' , age: 18}
+    // console.log(name)
+    // console.log(age)
+    
+
+    //结构数组对象
+    const pig = [
+      {
+      uname: 'peiqi',
+      age: 18
+      }
+    ]
+    const [{uname , age}] = pig
+    console.log(uname)
+    console.log(age)
+
+  </script>
+</body>
+</html>

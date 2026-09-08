@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <script>
+    // function outer() {
+    //   let a = 10
+    //   function fn() {
+    //     console.log(a)
+    //   }
+    //   fn()
+    // }
+    // outer()
+
+    //常见的闭包形式 外部可以访问使用函数内部的变量
+    // function outer() {
+    //   let a = 10
+    //   function fn() {
+    //     console.log(a)
+    //   }
+    //   return fn
+    // }
+    // const fun = outer()
+    // fun()
+
+    // let i = 0
+    // function fn() {
+    //   i++
+    //   console.log(i)
+    // }
+
+    function count() {
+      let i = 0
+      function fn() {
+        i++
+        console.log(i)
+      }
+      return fn
+    }
+    const fun = count()
+  </script>
+</body>
+</html>

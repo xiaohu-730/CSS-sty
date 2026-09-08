@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <script>
+    const pig = {
+      uname: 'peiqi',
+      age: 6
+    }
+    // const {uname, age} = pig
+    // console.log(uname, age);
+    
+    const {uname: name , age} = pig
+    console.log(name, age)
+
+    const goods = [
+      {
+        goodsName: 'xiaomi',
+        price: 1999
+      }
+    ]
+    const [{goodsName, price}] = goods
+    console.log(goodsName, price)
+  </script>
+</body>
+</html>
